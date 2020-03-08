@@ -8,9 +8,6 @@
   <a href="#about">About</a>
 </div>
 
-.sidebar {
-    padding-left: 16px;
-}
 .sidebar li {
     list-style: disc;
 }
