@@ -11,7 +11,7 @@
 </ul>  
 
 <h2>Server Information</h2>
-  <li> <a href="https://discordapp.com/invite/AH5MVwd">Server Info</a> 
+  <li> <a href="https://github.com/SluppyMcPuppy/SluppyMcPuppyMC/wiki/Server-Info">Server Info</a> 
        <ul style="list-style-type:circle;">
        <li> <a href="https://discordapp.com/invite/AH5MVwd"> Rules </li>
        <li> <a href="https://discordapp.com/invite/AH5MVwd"> Plugins </li>
