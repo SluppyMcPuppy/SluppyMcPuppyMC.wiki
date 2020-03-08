@@ -9,9 +9,9 @@
   <li> <a href="https://www.twitch.tv/sluppymcpuppy">Twitch</a> </li>
   <li> <a href="https://discordapp.com/invite/AH5MVwd">Discord</a> 
        <ul style="list-style-type:disc;">
-       <li>Coffee</li>
-       <li>Tea</li>
-       <li>Milk</li>
+       <li> <a href="https://discordapp.com/invite/AH5MVwd">Discord </li>
+       <li> <a href="https://discordapp.com/invite/AH5MVwd">Discord </li>
+       <li> <a href="https://discordapp.com/invite/AH5MVwd">Discord </li>
       </ul>  
   </li>
 </ul>  
