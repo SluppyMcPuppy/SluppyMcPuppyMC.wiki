@@ -1,5 +1,5 @@
 <head>
-  <link rel="stylesheet" type="text/css" href="style.css">
+  <link rel="stylesheet" type="text/css" href="https://github.com/SluppyMcPuppy/SluppyMcPuppyMC/blob/master/style.css">
 </head>
 ![header](https://i.imgur.com/bSTHZ11.png)
 Welcome to the SluppyMcPuppyMC wiki! This is the go-to source for all information relating to the Minecraft server!
