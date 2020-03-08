@@ -2,19 +2,21 @@
 <html>
 <body>
 
-<h2>Contents List</h2>
+<h1>Contents List</h1>
 
 <ul style="list-style-type:disc;">
   <li> <a href="https://github.com/SluppyMcPuppy/SluppyMcPuppyMC/wiki">Home</a> </li>
   <li> <a href="https://github.com/SluppyMcPuppy/SluppyMcPuppyMC/wiki/Getting-Started">Getting Started</a> </li>
-  <li> <a href="https://discordapp.com/invite/AH5MVwd">Discord</a> 
-       <ul style="list-style-type:disc;">
-       <li> <a href="https://discordapp.com/invite/AH5MVwd"> Discord </li>
-       <li> <a href="https://discordapp.com/invite/AH5MVwd"> Discord </li>
-       <li> <a href="https://discordapp.com/invite/AH5MVwd"> Discord </li>
-      </ul>  
-  </li>
+  <li> <a href="https://github.com/SluppyMcPuppy/SluppyMcPuppyMC/wiki/Special-Thanks">Special Thanks</a> </li>
 </ul>  
 
+<h2>Server Information</h2>
+  <li> <a href="https://discordapp.com/invite/AH5MVwd">Server Info</a> 
+       <ul style="list-style-type:circle;">
+       <li> <a href="https://discordapp.com/invite/AH5MVwd"> Rules </li>
+       <li> <a href="https://discordapp.com/invite/AH5MVwd"> Plugins </li>
+       <li> <a href="https://discordapp.com/invite/AH5MVwd"> Commands </li>
+      </ul>  
+  </li>
 </body>
 </html>
