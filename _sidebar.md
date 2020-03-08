@@ -1,9 +1,9 @@
 <div class="sidebar">
-  <a class="active" href="#home">Home</a>
+  <a class="active" href="https://github.com/SluppyMcPuppy/SluppyMcPuppyMC/wiki">Home</a>
   <br>
-  <a href="#news">News</a>
+  <a href="https://www.twitch.tv/sluppymcpuppy">Twitch</a>
   <br>
-  <a href="#contact">Contact</a>
+  <a href="https://discordapp.com/invite/AH5MVwd">Discord</a>
   <br>
   <a href="#about">About</a>
 </div>
