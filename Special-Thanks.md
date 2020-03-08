@@ -20,4 +20,4 @@ This is basically the credits page, but I wanted to personally thank everyone li
 ## Plugin Creators
 A big thank you to all the people who work hard to bring us the plugins we know and love! 
 
-A full summary of the plugins we use alongside links to all of their dev pages can be found on the "Plugins" page!
+A full summary of the plugins we use alongside links to all of their dev pages can be found on the [Plugins](https://github.com/SluppyMcPuppy/SluppyMcPuppyMC/wiki/Special-Thanks) page!
