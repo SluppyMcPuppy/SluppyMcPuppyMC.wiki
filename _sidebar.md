@@ -1,13 +1,14 @@
-<div class="sidebar">
-  <a class="active" href="https://github.com/SluppyMcPuppy/SluppyMcPuppyMC/wiki">Home</a>
-  <br>
-  <a href="https://www.twitch.tv/sluppymcpuppy">Twitch</a>
-  <br>
-  <a href="https://discordapp.com/invite/AH5MVwd">Discord</a>
-  <br>
-  <a href="#about">About</a>
-</div>
+<!DOCTYPE html>
+<html>
+<body>
 
-.sidebar li {
-    list-style: disc;
-}
+<h2>Unordered List with Disc Bullets</h2>
+
+<ul style="list-style-type:disc;">
+  <li><a href="https://www.twitch.tv/sluppymcpuppy">Twitch</a></li>
+  <li>Tea</li>
+  <li>Milk</li>
+</ul>  
+
+</body>
+</html>
