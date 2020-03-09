@@ -2,6 +2,8 @@
 # Server Info
 The SluppyMcPuppy Minecraft server uses the latest version of Spigot to manage/host all our plugins, we try to keep the server as up to date as we can but may have to remain on a previous version if not all plugins have updates available. This is a rare issue though, so no need to worry:)
 
+Any updates, such as new commands/plugins, will be immediately listed here so make sure to check back if you're unsure about anything!
+
 ***
 
 ## Rules
@@ -52,3 +54,7 @@ First and foremost, remember to lock your doors/chests/furnaces! This is done by
 ### Donator Exclusives
 * /fly
 * /feed
+
+***
+## Plugins
+Below you will find a complete list of all the plugins we use on the server along with a link to their spigot pages!
