@@ -1,1 +1,54 @@
 ![alt text](https://i.imgur.com/bSTHZ11.png "Banner")
+# Server Info
+The SluppyMcPuppy Minecraft server uses the latest version of Spigot to manage/host all our plugins, we try to keep the server as up to date as we can but may have to remain on a previous version if not all plugins have updates available. This is a rare issue though, so no need to worry:)
+
+***
+
+## Rules
+This server is designed to be a friendly environment where players can join, chill and have a good time! Because of this, any form of bullying/abuse will not be tolerated.
+
+While we do our best to ensure everyone has access to basic land claiming and chest protection, there is always a risk that someone may forget to lock their chest or even claim their build entirely. This means that we enforce a strict "no griefing" policy, there's no need to be a dick and ruin someones hard work.
+
+At the end of the day, we're all here to have a good time and spread good vibes. If this isn't what you're looking for from a server, i'm sure there are others available to accommodate your needs. We'll still be here if you change your mind.
+
+***
+
+## Commands
+There are various commands available to players when they first join the serve, with more being available with each rank. Donator's for example receive bonus permissions that allow them to use more commands.
+
+First and foremost, remember to lock your doors/chests/furnaces! This is done by holding a blank sign in your hand and right clicking the object you wish to lock. This prevents other plays from accessing your items!
+
+### Most Important Commands
+* /kits
+* /warp spawn
+### Set your home!
+
+* /sethome <homename>
+* /home <homename>
+
+### Teleport back to your death location!
+* /dback
+
+### General Teleportation
+* /tpa <player>
+* /tpahere <player>
+* /tpaccept
+* /tpdeny
+
+### Village/land claim
+* /village create <villagename>
+* /village claim
+* /village invite <player>
+* /village kick <player>
+* /village unclaim
+* /village disband
+
+### Just for fun
+* /marry
+* /kiss
+* /hug
+* /divorce
+
+### Donator Exclusives
+* /fly
+* /feed
