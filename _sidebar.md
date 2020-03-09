@@ -15,7 +15,7 @@
        <ul style="list-style-type:disc;">
        <li> <a href="https://github.com/SluppyMcPuppy/SluppyMcPuppyMC/wiki/Server-Info#rules"> Rules </li>
        <li> <a href="https://github.com/SluppyMcPuppy/SluppyMcPuppyMC/wiki/Server-Info#commands"> Commands </li>
-       <li> <a href="https://discordapp.com/invite/AH5MVwd"> Commands </li>
+       <li> <a href="https://github.com/SluppyMcPuppy/SluppyMcPuppyMC/wiki/Server-Info#plugins"> Plugins </li>
       </ul>  
   </li>
 </body>
