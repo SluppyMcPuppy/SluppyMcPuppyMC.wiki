@@ -11,7 +11,7 @@ In the beginning there wasn't really much to the server apart from three friends
 ***
 
 ### Contact
-If you wish to contact me or a member of staff about anything, whether it's related to the server or just an query for more information the [Discord Channel](https://discordapp.com/invite/AH5MVwd) is the way to go!
+If you wish to contact me or a member of staff about anything, whether it's related to the server or just a query for more information the [Discord Channel](https://discordapp.com/invite/AH5MVwd) is the way to go!
 
 More often than not at least one of us is available, if not we'll make sure to get back to you ASAP! If you're confused on who the staff are you can find them under the "Mods" role in the Discord.
 
