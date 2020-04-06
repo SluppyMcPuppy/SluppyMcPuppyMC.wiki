@@ -37,13 +37,11 @@ First and foremost, remember to lock your doors/chests/furnaces! This is done by
 * /tpaccept
 * /tpdeny
 
-### Village/land claim
-* /village create <villagename>
-* /village claim
-* /village invite <player>
-* /village kick <player>
-* /village unclaim
-* /village disband
+### Land claim
+* First do /kits and select the "claim kit"
+* Then use the golden shovel to select the area you want to claim
+* All done! You have now claimed that land, as long as you have enough claim blocks
+* Use the provided stick, or any stick actually, to check your claim boundaries
 
 ### Just for fun
 * /marry
