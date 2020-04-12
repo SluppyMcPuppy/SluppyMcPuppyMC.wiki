@@ -6,7 +6,7 @@
 
 <ul style="list-style-type:disc;">
   <li> <a href="https://github.com/SluppyMcPuppy/SluppyMcPuppyMC/wiki">Home</a> </li>
-  <li> <a href="https://github.com/SluppyMcPuppy/SluppyMcPuppyMC/wiki/Getting-Started">Server Roadmap</a> </li>
+  <li> <a href="https://github.com/SluppyMcPuppy/SluppyMcPuppyMC/wiki/Server-Roadmap">Server Roadmap</a> </li>
   <li> <a href="https://github.com/SluppyMcPuppy/SluppyMcPuppyMC/wiki/Special-Thanks">Special Thanks</a> </li>
 </ul>  
 
