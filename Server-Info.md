@@ -21,8 +21,11 @@ There are various commands available to players when they first join the serve, 
 First and foremost, remember to lock your doors/chests/furnaces! This is done by holding a blank sign in your hand and right clicking the object you wish to lock. This prevents other plays from accessing your items!
 
 ### Most Important Commands
+* /vote
 * /kits
 * /warp spawn
+* /warp crates
+* /warp portals
 ### Set your home!
 
 * /sethome <homename>
@@ -51,7 +54,7 @@ First and foremost, remember to lock your doors/chests/furnaces! This is done by
 
 ### Donator Exclusives
 * /fly
-* /feed
+* /feed (also heals you!)
 
 ***
 ## Plugins
