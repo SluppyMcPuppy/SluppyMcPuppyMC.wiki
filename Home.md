@@ -6,7 +6,7 @@ Take your time to read through the command lists and see what's available to you
 ***
 
 ### In the beginning...
-In the beginning there wasn't really much to the server apart from three friends just messing around, now we've grown it into a public server with a multitude of plugins and an active community of both staff and players!
+In the beginning there wasn't really much to the server apart from a group friends just messing around, now we've grown it into a public server with a multitude of plugins and an active community of both staff and players!
 
 ***
 
