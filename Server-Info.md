@@ -57,27 +57,5 @@ First and foremost, remember to lock your doors/chests/furnaces! This is done by
 * /feed (also heals you!)
 
 ***
-## Plugins
-Below you will find a complete list of all the plugins we use on the server along with a link to their spigot pages!
-
-DeathTP - [Click here](https://www.spigotmc.org/resources/deathtp.68688/)
-
-LockettePro - [Click here](https://www.spigotmc.org/resources/lockettepro-for-1-14-1-15.74354/)
-
-Marriage Master - [Click here](https://www.spigotmc.org/resources/marriage-master-mc-1-7-1-15.19273/)
-
-HomePlus - [Click here](https://www.spigotmc.org/resources/homeplus-1-9-1-15-x-%E2%9E%9C-update-check-bstats-80-customizable.74643/)
-
-Villages - [Click here](https://www.spigotmc.org/threads/villages-a-unique-land-claim-plugin-1-14.375408/)
-
-OmegaWarps - [Click here](https://www.spigotmc.org/resources/omegawarps.74788/)
-
-Simple TPA - [Click here](https://www.spigotmc.org/resources/simple-tpa.64270/)
-
-VMJBasics - [Click here](https://www.spigotmc.org/resources/vmjbasics-permission-chat-and-group-manager-all-in-one.62812/)
-
-PlayerGUI - [Click here](https://www.spigotmc.org/resources/playergui.74596/)
-
-PlayerKits - [Click here](https://www.spigotmc.org/resources/playerkits-fully-configurable-kits-1-8-1-15.75185/)
-
-LuckPerms - [Click here](https://luckperms.net/)
+## Suggestions!
+Any plugin suggestions should be made via discord by pining either @SluppyMcPuppy or @Wernt, we'll consider all suggestions and will credit you if we approve and install them!
