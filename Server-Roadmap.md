@@ -1,23 +1,27 @@
 ![header](https://i.imgur.com/bSTHZ11.png)
-# A Special Thanks 
-This is basically the credits page, but I wanted to personally thank everyone listed below for their contributions to the server!
+# What is this page?
+This page acts as a way to view our progress on maintaining and developing the server! Here you will be able to view all current projects/tasks that are in the works and see which ones have been completed (completed tasks will be lined out).
 
 ***
 
-## Twitch Contributions 
-**DubZen**    - Most active Twitch mod, make sure to follow him on [his Twitch!](https://www.twitch.tv/dubzen)
+## Current Tasks 
+**PVP Arena**          - Currently in development, once completed will be accessed using /warp pvp
 
-**Jtuggerz**  - First Twitch mod to help with growing the community
+**Market**             - Not yet built, still in the planning stage.
 
-## Discord Contributions
-**DubZen**   - Not only is he a twitch mod, he's also a mod on the discord!
+**Shop GUI**           - Finishing up pricing everything, will be available soon!
 
-## Server Contributions
-**Wernt0**    - For building the Nether Hub
+**Portal Room**        - Almost finished, just need to add the end portal.
 
-**SeaJay123** - For building the spawn church
+## Completed Tasks
+**N̶e̶w̶ ̶S̶p̶a̶w̶n̶ ̶R̶o̶o̶m̶**     - A new, improved room spawn room!
 
-## Plugin Creators
-A big thank you to all the people who work hard to bring us the plugins we know and love! 
+**C̶r̶a̶t̶e̶ ̶R̶o̶o̶m̶**         - Use your keys here to earn rewards!
 
-A full summary of the plugins we use alongside links to all of their dev pages can be found on the [Plugins](https://github.com/SluppyMcPuppy/SluppyMcPuppyMC/wiki/Plugins) page!
+**V̶o̶t̶e̶ ̶S̶y̶s̶t̶e̶m̶**        - Remember to vote for our server!
+
+**R̶e̶b̶u̶i̶l̶d̶ ̶S̶p̶a̶w̶n̶ ̶W̶a̶l̶l̶** - Everyone loves some architecture!
+
+**W̶e̶b̶s̶t̶o̶r̶e̶**           - Our webstore is up and running!
+
+**S̶e̶c̶u̶r̶i̶t̶y̶**           - We now have better security for the server!
