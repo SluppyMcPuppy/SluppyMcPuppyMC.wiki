@@ -13,7 +13,13 @@ This page acts as a way to view our progress on maintaining and developing the s
 
 **Portal Room**        - Almost finished, just need to add the end portal.
 
+**Fix Ender Dragon Damage**  - Fix config so that the Ender Dragon doesn't damage blocks.
+
 ## Completed Tasks
+**S̶h̶o̶p̶ ̶G̶U̶I̶**           - Configure prices and items available on the shop GUI ready for launch.
+
+**E̶n̶d̶ ̶&̶ ̶N̶e̶t̶h̶e̶r̶ ̶H̶u̶b̶s̶**  - Build and complete both the End hub and the Nether hub.
+
 **N̶e̶w̶ ̶S̶p̶a̶w̶n̶ ̶R̶o̶o̶m̶**     - A new, improved room spawn room!
 
 **C̶r̶a̶t̶e̶ ̶R̶o̶o̶m̶**         - Use your keys here to earn rewards!
