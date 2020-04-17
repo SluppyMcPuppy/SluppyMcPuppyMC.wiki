@@ -51,6 +51,12 @@ First and foremost, remember to lock your doors/chests/furnaces! This is done by
 * You can work up to 3 different jobs to earn money! 
 * Remember you can always quit your current job and switch to another anytime you like!
 
+### Economy
+* /bal
+* /shop
+* /ah
+* Player chest shops are planned for the future!
+
 ### Just for fun
 * /marry
 * /kiss
