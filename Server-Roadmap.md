@@ -7,17 +7,14 @@ This page acts as a way to view our progress on maintaining and developing the s
 ## Current Tasks 
 **Market**             - Not yet built, still in the planning stage.
 
-**Shop GUI**           - Finishing up pricing everything, will be available soon!
-
 **Portal Room**        - Almost finished, just need to add the end portal.
-
 
 ## Completed Tasks
 **F̶i̶x̶ ̶E̶n̶d̶e̶r̶ ̶D̶r̶a̶g̶o̶n̶ ̶D̶a̶m̶a̶g̶e̶**  - Fix config so that the Ender Dragon doesn't damage blocks.
 
-**P̶V̶P̶ ̶A̶r̶e̶n̶a̶**          - Completed, can be accessed using /warp pvp
+**P̶V̶P̶ ̶A̶r̶e̶n̶a̶**          - Completed, can be accessed using /warp pvp.
 
-**S̶h̶o̶p̶ ̶G̶U̶I̶**           - Configure prices and items available on the shop GUI ready for launch.
+**S̶h̶o̶p̶ ̶G̶U̶I̶ ̶&̶ ̶A̶u̶c̶t̶i̶o̶n̶ ̶H̶o̶u̶s̶e̶** - The shop and auction house are now live!
 
 **E̶n̶d̶ ̶&̶ ̶N̶e̶t̶h̶e̶r̶ ̶H̶u̶b̶s̶**  - Build and complete both the End hub and the Nether hub.
 
